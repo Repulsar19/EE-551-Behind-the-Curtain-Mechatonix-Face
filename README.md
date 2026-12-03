@@ -5,7 +5,10 @@
 The Behind The Curtain Mechatonix Face is operated by running the file robot_voice_with_animation.py and speaking into your device's microphone. The file face_graphics.py must be downloaded so that it can be imported by robot_voice_with_animation.py. Below is a list of necessary packages that must be downloaded in correspondence with each of these two files:
 
 For robot_voice_with_animation.py:
-Whisper Model download link : https://huggingface.co/openai/whisper-small.en
+Required models : https://drive.google.com/drive/folders/1DWKz44WSTqU3-xv3Fs1rijJ9dScLzrTB?usp=drive_link
+
+After downloading the files, extract the file , paste the "models" folder in environment folder where python program is saved.
+
 1. Must have faster_whisper installed
 2. Must have piper installed
 3. Must have sounddevice installed
