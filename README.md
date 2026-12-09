@@ -2,7 +2,7 @@
 
 
 
-The Behind The Curtain Mechatonix Face is operated by downloading all .py files in this repository, running behind_the_face_gui.py, and speaking into your device's microphone. The graphical user interface presents the user with options to change the mic threshold and silence delay, pause/unpause the program, clear the log of the robot's speech, and reset all settings. Below are instructions for downloading necessary packages that must be downloaded to run this program.
+The Behind The Curtain Mechatonix Face is operated by downloading all .py files in this repository, running behind_the_face_gui.py, and speaking into your device's microphone. The graphical user interface presents the user with options to change the mic threshold and silence delay, pause/unpause the program, clear the log of the robot's speech, and reset all settings. Below are instructions for downloading necessary packages that must be downloaded to run this program:
 
 Required models : https://drive.google.com/drive/folders/1DWKz44WSTqU3-xv3Fs1rijJ9dScLzrTB?usp=drive_link
 
