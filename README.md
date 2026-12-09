@@ -8,14 +8,14 @@ Required models : https://drive.google.com/drive/folders/1DWKz44WSTqU3-xv3Fs1rij
 
 After downloading the files, extract the file, paste the "models" folder in environment folder where python program is saved (please move second inner folder as extraction creates a duplicate folder).
 
-For robot_voice_with_animation.py:
+For robot_voice_v3.py:
 1. Must have faster_whisper installed
 2. Must have piper installed
 3. Must have sounddevice installed
 4. Must have numpy installed
 5. Must have pyttsx3 installed
 
-For face_graphics.py:
+For face_animation_v2.py:
 1. Must have pygame-ce installed
 
 If these instructions are followed then the program should run successfully. The user may need to change the mic threshold and silence delay settings to get the program to work optimally.
