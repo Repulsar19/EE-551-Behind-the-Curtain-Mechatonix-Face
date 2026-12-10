@@ -18,4 +18,4 @@ For robot_voice_v3.py:
 For face_animation_v2.py:
 1. Must have pygame-ce installed
 
-If these instructions are followed then the program should run successfully. The user may need to change the mic threshold and silence delay settings to get the program to work optimally.
+If these instructions are followed then the program should run successfully. The user may need to change the mic threshold and silence delay settings to get the program to work optimally. Low to medium levels is recommended for each of these settings.
